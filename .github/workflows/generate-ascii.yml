@@ -9,17 +9,8 @@ jobs:
       - name: Checkout Repo
         uses: actions/checkout@v7
 
-      - name: Install cowsay program
-        run: sudo apt-get install cowsay -y
-
-      - name: Execute cowsay CMD
-        run: cowsay -f dragon "Run for cover, I am a DRAGON....RAWR" >> dragon.txt
-
-      - name: Test File exists
-        run: grep -i "dragon" dragon.txt
-
-      - name: Read file
-        run: cat dragon.txt
-
-      - name: Checkout Repo files
+      - name: List repo files
         run: ls -ltra
+
+      - name: Executing shell script
+        run: ./ascii-script.sh
